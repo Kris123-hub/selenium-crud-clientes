@@ -1,15 +1,4 @@
-"""B-00: Pruebas de límites (boundary) del formulario de Clientes.
-
-Los límites los fijan los atributos `maxlength` del HTML y la validación
-local de app.js:
-
-  * nombre:   máximo 100 caracteres (lo excedente se trunca al escribir)
-  * email:    máximo 150 caracteres (lo excedente se trunca al escribir);
-              además el servidor exige ≤ 64 caracteres en la parte local
-              (RFC 5321), así que el email válido más largo es de 69
-  * telefono: máximo 20 caracteres  (lo excedente se trunca al escribir)
-  * ciudad:   máximo 100 caracteres (lo excedente se trunca al escribir)
-"""
+"""Pruebas de límites (boundary) del formulario de Clientes."""
 
 import pytest
 

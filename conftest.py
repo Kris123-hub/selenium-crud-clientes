@@ -14,8 +14,7 @@ from pages.login_page import LoginPage
 # Credenciales de demostración (semilla en api/db/schema.sql de la app).
 CREDENCIALES = {"usuario": "admin", "password": "admin123"}
 
-# Registro de drivers activos: permite tomar capturas en el hook de informes
-# aunque el driver no sea argumento directo del test.
+# Drivers activos: permite tomar capturas en el hook de informes.
 _DRIVERS = {}
 
 

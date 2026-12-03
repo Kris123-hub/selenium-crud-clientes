@@ -1,8 +1,4 @@
-"""V-00: Pruebas de validación del formulario de Clientes.
-
-La app valida en el cliente antes de llamar a la API: los mensajes que se
-comprueban aquí son los de validación local (no se crean registros).
-"""
+"""Pruebas de validación del formulario de Clientes."""
 
 import pytest
 

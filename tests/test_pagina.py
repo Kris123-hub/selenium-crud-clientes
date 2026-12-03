@@ -1,9 +1,4 @@
-"""P-00: Pruebas de carga y estructura de la página de Clientes.
-
-Verifican que la vista se carga correctamente, que su estructura es la
-esperada y que los datos semilla (Read sobre la base de datos) aparecen
-en la tabla.
-"""
+"""Pruebas de carga y estructura de la página de Clientes."""
 
 import pytest
 from selenium.webdriver.common.by import By

@@ -1,8 +1,4 @@
-"""CRUD: Pruebas de Crear, Leer, Actualizar y Eliminar sobre la vista de Clientes.
-
-Cada prueba trabaja con un cliente único (sufijo aleatorio) para no
-interferir entre sí y se limpia al terminar.
-"""
+"""Pruebas de CRUD sobre la vista de Clientes."""
 
 import pytest
 
@@ -123,11 +119,7 @@ def test_d02_descartar_eliminar(pagina, datos_cliente_unicos):
 
 @pytest.mark.crud
 def test_f01_flujo_completo_crud(pagina, datos_cliente_unicos):
-    """Flujo completo: Crear -> Leer -> Actualizar -> Leer -> Eliminar -> Leer.
-
-    Recorre las cuatro operaciones en orden natural para demostrar el ciclo
-    completo de vida de un registro.
-    """
+    """Flujo completo: Crear -> Leer -> Actualizar -> Leer -> Eliminar -> Leer."""
     datos = dict(datos_cliente_unicos)
 
     # 1. CREATE

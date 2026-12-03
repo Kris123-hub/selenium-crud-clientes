@@ -1,9 +1,4 @@
-"""L-00: Pruebas del login (acceso protegido a la aplicación).
-
-Cobertura por flujo: camino feliz (L-01), negativos (L-02, L-03),
-límite de longitud de contraseña (L-04) y seguridad de sesión (L-05, L-06).
-Cada prueba usa un navegador limpio (sin cookies de sesión).
-"""
+"""Pruebas del login."""
 
 import pytest
 from selenium.webdriver.common.by import By
